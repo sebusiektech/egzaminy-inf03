@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <link rel="stylesheet" href="styl.css">
+    <title>Tatuaże</title>
+</head>
+
+<body>
+    <div id="header1">
+        <img src="logo.png" alt="salon">
+    </div>
+
+    <div id="header2">
+        <h1>Studio Tatuażu</h1>
+    </div>
+
+    <section>
+        <h2>Galeria</h2>
+        <img src="smok.png" alt="smok.png" class="miniatury">
+        <img src="koliber.png" alt="koliber.png" class="miniatury">
+    </section>
+
+    <aside>
+        <h3>Dodaj wzór</h3>
+        <form>
+
+            <label for="wzor">Wzór:</label><br>
+            <input type="file" name="wzor" id="wzor" accept="image/png">
+
+            <br>
+
+            <label for="kolor">Kolor:</label><br>
+            <select name="kolor" id="kolor">
+                <option value="czarny">Czarny</option>
+                <option value="czerwony">Czerwony</option>
+                <option value="zielony">Zielony</option>
+                <option value="niebieski">Niebieski</option>
+            </select>
+
+            <br>
+
+            <label for="cena">Cena:</label><br>
+            <input type="number" name="cena" id="cena">
+            <br>
+            <button onclick="dodaj(); return false;">Dodaj Wzór</button>
+
+        </form>
+    </aside>
+
+    <footer>Autor strony: sebusiektech</footer>
+
+
+    <script>
+        function dodaj() {
+            let wzor = document.getElementById('wzor');
+
+            let kolor = document.getElementById('kolor');
+            let wybrany_kolor = kolor.value;
+
+            let cena = document.getElementById('cena');
+            let wybrana_cena = cena.value;
+
+            const nazwa_pliku = wzor.files[0].name;
+            console.log(nazwa_pliku);
+
+            if (!wybrany_kolor || !wybrana_cena || !nazwa_pliku) {
+                alert("Nie podałeś wszystkiego!");
+            } else {
+                // alert("Wzór: ${nazwa_pliku}, kolor ${kolor} w cenia ${cena} zł")
+                let obraz = document.createElement('img');
+
+                obraz.src = nazwa_pliku;
+                obraz.alt = nazwa_pliku;
+
+                obraz.className = 'miniatury';
+
+                let sekcja = document.querySelector('section');
+                sekcja.appendChild(obraz);
+
+                alert("Wzór: " + nazwa_pliku + ", kolor " + wybrany_kolor + " w cenie " + wybrana_cena + "zł");
+
+            }
+
+        }
+
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,54 @@
+*{
+    font-family: 'Gill Sans MT', 'Calibri';
+}
+
+body{
+    width: 90%;
+    margin: 0 auto;
+}
+
+#header1{
+    width: 40%;
+}
+
+#header2{
+    width: 60%;
+    text-align: right;
+}
+
+#header1, #header2{
+    float: left;
+}
+
+#aktorzy{
+    margin: 0 auto;
+}
+
+.aktor{
+    width: 15em;
+    text-align: center;
+    display: inline-block;
+}
+
+.profil-aktora{
+    width: 25em;
+    text-align: center;
+}
+
+img{
+    width: 90%;
+    border-radius: 50%;
+}
+
+.aktor p{
+    font-size: 125%;
+}
+
+a{
+    color: black;
+    text-decoration: none;
+}
+
+a:hover{
+    color: #E30613;
+}

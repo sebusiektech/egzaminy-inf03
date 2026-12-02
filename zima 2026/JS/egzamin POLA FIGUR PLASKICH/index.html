@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styl.css">
+    <title>Pola figur</title>
+</head>
+<body>
+    <header>
+        <h2>Pola figur płaskich</h2>
+    </header>
+
+    <main>
+        <nav>
+            <h3>MENU</h3>
+            <ul>
+                <li><a href="index.html">Prostokąt i trójkąt</a></li>
+                <li><a href="kolo.html">Okrąg i koło</a></li>
+            </ul>
+        </nav>
+
+        <section>
+            <img src="1d.bmp" alt="Figura" id="obraz">
+            <br>
+            <img src="1m.bmp" alt="Wybierz trójkąt" class="figura" id="trojkat">
+            <img src="2m.bmp" alt="Wybierz prostokąt" class="figura" id="prostokat">
+        </section>
+
+        <aside>
+            <h3>Pole prostokąta / pole trójkąta</h3>
+            <label for="bok-podstawa">Bok prostokąta / podstawa trójkąta</label>
+            <br>
+            <input type="number" name="bok-podstawa" id="bok-podstawa">
+            <br>
+            <label for="bok-wysokosc">Drugi bok prostokąta / wysokosc trójkąta</label>
+            <br>
+            <input type="number" name="bok-wysokosc" id="bok-wysokosc">
+            <br>
+            <button type="button" id="oblicz">Oblicz</button>
+
+            <p id="wynik"></p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>Autor: 00000000000</p>
+    </footer>
+
+    <script src="skrypt.js"></script>
+</body>
+</html>

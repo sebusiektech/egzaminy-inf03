@@ -1,0 +1,54 @@
+*{
+    font-family: Segoe UI, Tahoma;
+}
+
+#header1{
+    width: 40%;
+}
+
+#header2{
+    width: 60%;
+    text-align: right;
+}
+
+#header1, #header2{
+    float: left;
+}
+
+main{
+    clear: both;
+}
+
+ul{
+    list-style-type: none;
+}
+
+li{
+    display: inline;
+}
+
+a{
+    text-decoration: none;
+    color: #0077A2;
+}
+
+li > a{
+    padding: 1em;
+}
+
+h1{
+    text-align: center;
+}
+
+img{
+    width: 20em;
+    margin: 1em; 
+}
+
+img:hover{
+    outline: 3px dashed #E30613;
+}
+
+main > section{
+    text-align: center;
+}
