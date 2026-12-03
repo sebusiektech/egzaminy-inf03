@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styl.css">
+    <title>Salon rowerowy</title>
+</head>
+<body>
+    <header>
+        <img src="1.jpg" alt="rower">
+        <img src="2.jpg" alt="rower">
+        <img src="3.jpg" alt="rower">
+        <img src="4.jpg" alt="rower">
+        <img src="5.jpg" alt="rower">
+    </header>
+
+    <main>
+        <h1>Dobierz rozmiar ramy roweru do wzrostu</h1>
+
+        <h2>Wybierz rodzaj roweru</h2>
+
+        <input type="radio" name="rowery" id="gorski" value="gorski" checked>
+        <label for="gorski" class="klasa_etykiety" title="górski z kołami 29">górski  z  kołami  29</label>
+
+        <input type="radio" name="rowery" id="szosa" value="szosa">
+        <label for="szosa" class="klasa_etykiety" title="szosa">szosa</label>
+        
+        <input type="radio" name="rowery" id="trekking" value="trekking">
+        <label for="trekking" class="klasa_etykiety" title="trekking">trekking</label>
+
+        <h2>Podaj swój wzrost</h2>
+        <input type="range" name="wzrost" id="wzrost" value="150" min="100" max="220" oninput="skrypt1()">
+
+        <input type="number" name="wzrost_n" id="wzrost_n" value="150">
+
+        <button type="button" class="klasa_etykiety" onclick="skrypt2()">Sprawdź</button>
+
+        <p id="wynik"></p>
+    </main>
+
+    <aside>
+        <h1>Polecane firmy</h1>
+        <p class="logo1 prawa">cup</p>
+        <p class="logo2">glass</p>
+        <p class="logo1 srodek">spoon</p>
+        <p class="logo2 prawa">teaspoon</p>
+        <p class="logo1">fork</p>
+    </aside>
+
+    <footer id="pierwszy">
+        <h4>Oferowane typy rowerów</h4>
+        <ul>
+            <li>górskie</li>
+            <ul>
+                <li>koła 29 cali</li>
+                <li>koła 26 cali</li>
+            </ul>
+            <li>szosowe</li>
+            <li>miejskie</li>
+        </ul>
+    </footer>
+
+    <footer id="drugi">
+        <h4>Informacje</h4>
+
+        <table>
+            <tr>
+                <td>Autor: </td>
+                <td>sebusiektech</td>
+            </tr>
+            
+            <tr>
+                <td>Aktualna data: </td>
+                <td id="data"></td>
+            </tr>
+        </table>
+    </footer>
+
+    <script src="skrypty.js"></script>
+</body>
+</html>
