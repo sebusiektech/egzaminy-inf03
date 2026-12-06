@@ -1,0 +1,4 @@
+1. SELECT id, nazwa, zdjecie FROM gry;
+2. SELECT nazwa, LEFT(`opis`, 100), punkty, cena FROM gry WHERE id = 1;
+3. SELECT nazwa, punkty FROM gry ORDER BY punkty DESC LIMIT 5;
+4. INSERT INTO `gry`(`nazwa`, `opis`, `punkty`, `cena`, `zdjecie`) VALUES ('Zamczysko','Na odludziu stoi opuszczone zamczysko, w kt�rym znajduje si� skarb strze�ony przez z�owrogie demony i duchy','200','50','zamczysko.jpg');
