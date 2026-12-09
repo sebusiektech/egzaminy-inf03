@@ -1,0 +1,100 @@
+*{
+    font-family: Verdana;
+}
+
+body{
+    background-color: lavender;
+    margin: 0;
+}
+
+header, footer{
+    background-color: midnightblue;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+section{
+    background-color: white;
+    width: 60%;
+    margin: 20px auto;
+    padding: 15px;
+    box-shadow: 0px 0px 10px DimGray;
+}
+
+h2{
+    color: midnightblue;
+}
+
+#pamieci{
+    text-align: center;
+}
+
+#pamieci h2{
+    text-shadow: 3px 3px 5px Gray;
+}
+
+#jowisz{
+    position: absolute;
+    left: 2%;
+    top: 130px;
+    width: 16%;
+}
+
+#klucz{
+    position: absolute;
+    right: 5%;
+    top: 300px;
+    width: 12%;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td{
+    border: 1px solid midnightblue;
+    padding: 6px;
+}
+
+th{
+    background-color: lightsteelblue;
+}
+
+tr:hover{
+    background-color: gold;
+}
+
+.pamiec{
+    background-color: dimgray;
+    color: white;
+    font-style: italic;
+}
+
+input, select{
+    margin: 5px;
+}
+
+button{
+    background-color: midnightblue;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+
+button:hover{
+    background-color: crimson;
+}
+
+@media (max-width: 800px){
+    section {
+        width: 90%;
+    }
+
+    #jowisz, #klucz{
+        display: none;
+    }
+}

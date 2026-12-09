@@ -1,0 +1,4 @@
+1. SELECT zaloga.imie, zaloga.nazwisko, zaloga.kryptonim, funkcje.nazwa, zaloga.powrot FROM funkcje JOIN zaloga ON funkcje.id = zaloga.id_funkcji JOIN misje ON zaloga.id_misji = misje.id WHERE misje.nazwa = 'Odyssey 11' ORDER BY nazwisko ASC;
+2. SELECT nazwa, COUNT(*) AS `Liczba członków` FROM zaloga JOIN misje ON zaloga.id_misji = misje.id WHERE rok_startu > 2005 GROUP BY nazwa ORDER BY COUNT(*) DESC;
+3. CREATE TABLE zgloszenie (id INT PRIMARY KEY AUTO_INCREMENT, imie VARCHAR(30) NOT NULL, nazwisko VARCHAR(40) NOT NULL, wiek INT, specjalizacja VARCHAR(20), data_zgloszenia DATE);
+4. INSERT INTO zgloszenie (`imie`, `nazwisko`, `wiek`, `specjalizacja`, `data_zgloszenia`) VALUES ('Anna', 'Nowak', 27, 'pilot', CURDATE());
