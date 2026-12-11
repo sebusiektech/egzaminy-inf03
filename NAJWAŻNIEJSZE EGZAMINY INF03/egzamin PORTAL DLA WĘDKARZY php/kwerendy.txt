@@ -1,0 +1,4 @@
+1. SELECT id, nazwa, wystepowanie FROM Ryby WHERE styl_zycia = 1;
+2. SELECT Ryby_id, wymiar_ochronny FROM Okres_ochronny WHERE wymiar_ochronny < 30;
+3. SELECT nazwa, akwen, wojewodztwo FROM Ryby JOIN Lowisko ON Ryby.id = Lowisko.Ryby_id WHERE rodzaj = 3;
+4. ALTER TABLE Ryby ADD COLUMN dobowy_limit TINYINT UNSIGNED;

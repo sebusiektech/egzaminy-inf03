@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styl.css">
+    <title>Gra</title>
+</head>
+<body>
+    <header>
+        <h1>Zagraj w kółko i krzyżyk</h1>
+    </header>
+
+    <main>
+        <section id="lewa">
+            <h2>Gra kółko</h2>
+        </section>
+
+        <section id="srodkowa">
+            <table>
+                <tr>
+                    <td><img src="nic.png" class="pole" onclick="graj(this)"></td>
+                    <td><img src="nic.png" class="pole" onclick="graj(this)"></td>
+                    <td><img src="nic.png" class="pole" onclick="graj(this)"></td>
+                </tr>
+                <tr>
+                    <td><img src="nic.png" class="pole" onclick="graj(this)"></td>
+                    <td><img src="nic.png" class="pole" onclick="graj(this)"></td>
+                    <td><img src="nic.png" class="pole" onclick="graj(this)"></td>
+                </tr>
+                <tr>
+                    <td><img src="nic.png" class="pole" onclick="graj(this)"></td>
+                    <td><img src="nic.png" class="pole" onclick="graj(this)"></td>
+                    <td><img src="nic.png" class="pole" onclick="graj(this)"></td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="prawa">
+            <h2>Gra krzyżyk</h2>
+        </section>
+    </main>
+
+    <footer>
+        <a href="https://pl.battleship-game.org/" target="_blank">Zagraj w statki</a>
+        <p>Grę opracował: sebusiektech</p>
+    </footer>
+
+    <script>
+        let kolej = "o";
+
+        function graj(obrazek){
+            let prawa = document.getElementById("prawa");
+            let lewa = document.getElementById("lewa");
+            
+            if(obrazek.src.includes("o.png") || obrazek.src.includes("x.png")){
+                return;
+            }
+
+            if(kolej == "o"){
+                obrazek.src = "o.png";
+
+                lewa.style.visibility = "hidden";
+                prawa.style.visibility = "visible";
+                
+                kolej = "x";
+            }
+            else if(kolej == "x"){
+                obrazek.src = "x.png";
+
+                lewa.style.visibility = "visible";
+                prawa.style.visibility = "hidden";
+
+                kolej = "o";
+            }
+        }
+    </script>
+</body>
+</html>
