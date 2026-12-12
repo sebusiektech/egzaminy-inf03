@@ -1,0 +1,4 @@
+1. SELECT Data, Temat FROM szkolenia ORDER BY Data ASC;
+2. SELECT Data, Temat, Nazwisko, Imie FROM szkolenia JOIN trenerzy ON szkolenia.Id_trenera = trenerzy.Id;
+3. SELECT Imie, Nazwisko, COUNT(Id_trenera) FROM szkolenia JOIN trenerzy ON szkolenia.Id_trenera = trenerzy.Id GROUP BY Imie, Nazwisko;
+4. ALTER TABLE zapisy CHANGE COLUMN Id_klienta Id_sluchacza INT;
