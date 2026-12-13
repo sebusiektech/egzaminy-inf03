@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styl.css">
+    <title>Biuro turystyczne</title>
+</head>
+
+<body>
+    <header id="baner">
+        <h1>Zwiedzamy Polskę</h1>
+    </header>
+
+    <section id="blok-lewy">
+        <button type="button" onclick="poprzednie()">&lt;</button>
+    </section>
+
+    <section id="blok-srodkowy">
+        <img src="1.jpg" alt="Aktywne zdjęcie" id="aktywne_zdjecie">
+    </section>
+
+    <section id="blok-prawy">
+        <button type="button" onclick="nastepne()">&gt;</button>
+    </section>
+
+    <section id="blok-miniatur">
+        <img src="1.jpg" alt="Gdańsk">
+        <img src="2.jpg" alt="Kraków">
+        <img src="3.jpg" alt="Niedzica">
+        <img src="4.jpg" alt="Pieniny">
+        <img src="5.jpg" alt="Szklarska Poręba">
+        <img src="6.jpg" alt="Tatry">
+        <img src="7.jpg" alt="Wrocław">
+    </section>
+
+    <footer>
+        <h3>Autorem galerii jest:</h3>
+        <p>sebusiektech</p>
+        <a href="http://pixabay.com" target="_blank">Więcej zdjęć</a>
+    </footer>
+
+    <script>
+        let numer_zdjecia = 0;
+        const zdjecia = ["1.jpg", "2.jpg", "3.jpg", "4.jpg", "5.jpg", "6.jpg", "7.jpg"];
+
+        function nastepne() {
+            let zdjecie = document.getElementById("aktywne_zdjecie");
+
+            numer_zdjecia++;
+
+            if (numer_zdjecia >= zdjecia.length) {
+                numer_zdjecia = 0;
+            }
+
+            zdjecie.src = zdjecia[numer_zdjecia];
+        }
+
+        function poprzednie() {
+            let zdjecie = document.getElementById("aktywne_zdjecie");
+
+            numer_zdjecia--;
+
+            if (numer_zdjecia < 0) {
+                numer_zdjecia = zdjecia.length - 1;
+            }
+
+            zdjecie.src = zdjecia[numer_zdjecia];
+        }
+    </script>
+</body>
+
+</html>

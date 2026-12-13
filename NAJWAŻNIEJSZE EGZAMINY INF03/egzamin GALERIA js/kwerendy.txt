@@ -1,0 +1,4 @@
+1. SELECT miejsce, liczbaDni FROM Wycieczki WHERE cena < 1000;
+2. SELECT liczbaDni, AVG(cena) AS `sredniaCena` FROM Wycieczki GROUP BY liczbaDni;
+3. SELECT miejsce, nazwa FROM Zdjecia JOIN Wycieczki ON Zdjecia.Wycieczki_id = Wycieczki.id WHERE cena > 500;
+4. CREATE USER 'Ewa'@'localhost' IDENTIFIED BY 'Ewa!Ewa';
