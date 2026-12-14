@@ -1,0 +1,5 @@
+1. SELECT AVG(liczba_pracownikow) AS `średnia`, MIN(liczba_pracownikow) AS `najmniej`, MAX(liczba_pracownikow) AS `najwiecej` FROM wykonawcy;
+2. SELECT nazwa_firmy, liczba_pracownikow FROM wykonawcy WHERE liczba_pracownikow >= 40;
+3. SELECT DISTINCT miasto FROM klienci ORDER BY miasto ASC;
+4. SELECT imie, cena FROM zlecenia JOIN klienci USING (id_klienta) WHERE miasto = 'Poznań' AND rodzaj = 'malowanie';
+5. SELECT imie, nazwa_firmy FROM wykonawcy JOIN wykonanie USING (id_wykonawcy) JOIN zlecenia USING (id_zlecenia) JOIN klienci USING(id_klienta);
