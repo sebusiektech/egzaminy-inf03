@@ -1,0 +1,4 @@
+1. SELECT model FROM produkt;
+2. SELECT model, nazwa, cena, nazwa_pliku FROM buty JOIN produkt USING(model);
+3. SELECT nazwa, cena, kolor, kod_produktu, material, nazwa_pliku FROM buty JOIN produkt USING(model) WHERE model = 'P-59-03';
+4. INSERT INTO kategorie (`nazwa_kat`) VALUES ('Sandały');
