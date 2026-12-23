@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Montaż paneli podłogowych</title>
+</head>
+<body>
+    <header>
+        <img src="montaz_paneli.png" alt="firma usługowa">
+    </header>
+    
+    <nav>
+        <a href="index.html">Strona główna</a>
+        <a href="oferta.html">Oferta</a>
+        <a href="koszty.html">Kalkulator kosztów</a>
+    </nav>
+
+    <main>
+        <h1>Kalkulator kosztów montażu</h1>
+
+        <label for="szerokosc">Szerokość pamieszczenia [m]: </label>
+        <input type="number" name="szerokosc" id="szerokosc">
+
+        <label for="dlugosc">Długość pamieszczenia [m]: </label>
+        <input type="number" name="dlugosc" id="dlugosc">
+
+        <p>Typ panelu</p>
+
+        <input type="radio" name="panele" id="laminowane">
+        <label for="laminowane">Panele laminowane</label>
+        <br>
+        <input type="radio" name="panele" id="winylowe">
+        <label for="winylowe">Panele winylowe</label>
+        <br>
+        <input type="radio" name="panele" id="deska">
+        <label for="deska">Deska podłogowa</label>
+        <br>
+        <button type="button" onclick="oblicz()">Oblicz</button>
+
+        <p id="wynik"></p>
+    </main>
+
+    <footer>
+        <h5>Autor strony: sebusiektech</h5>
+    </footer>
+
+    <script>
+        const cena = {
+            laminowany: 12,
+            winylowy: 14,
+            deska: 18
+        }; 
+        
+        function oblicz(){
+            let szerokosc = document.getElementById("szerokosc");
+            let dlugosc = document.getElementById("dlugosc");
+
+            let wyborLaminowane = document.getElementById("laminowane");
+            let wyborWinylowe = document.getElementById("winylowe");
+            let wyborDeska = document.getElementById("deska");
+
+            let wynik = document.getElementById("wynik");
+
+            if(szerokosc != '' && dlugosc != ''){
+                pomiary = Number(szerokosc.value * dlugosc.value);
+                // alert(pomiary);
+
+                if(wyborLaminowane.checked){
+                    koszt = Number(pomiary * cena.laminowany);
+                    wynik.innerHTML = "Pole powierzchni pomieszczenia: " + pomiary + ", koszt montażu " + koszt;
+                }
+                else if(wyborWinylowe.checked){
+                    koszt = Number(pomiary * cena.winylowy);
+                    wynik.innerHTML = "Pole powierzchni pomieszczenia: " + pomiary + ", koszt montażu " + koszt;
+                }
+                else if(wyborDeska.checked){
+                    koszt = Number(pomiary * cena.deska);
+                    wynik.innerHTML = "Pole powierzchni pomieszczenia: " + pomiary + ", koszt montażu " + koszt;
+                }
+            }
+        }
+    </script>
+</body>
+</html>
