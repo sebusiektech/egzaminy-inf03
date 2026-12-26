@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styl.css">
+    <title>Restauracja Marchewka</title>
+</head>
+
+<body>
+    <header>
+        <section id="lewy-naglowek">
+            <h1>Restauracja Marchewka</h1>
+            <h3>Twoje wegetariańskie miejsce na mapie miasta</h3>
+        </section>
+
+        <section id="prawy-naglowek">
+            <img src="logo.png" alt="logo">
+        </section>
+    </header>
+
+    <main>
+        <section id="lewa-glowna">
+            <h4>Twoje zamówienie</h4>
+
+            <ul>
+
+            </ul>
+
+            <button type="button" onclick="wyczysc()">Wyczyść</button>
+            <button type="button" onclick="wyslij()">Zatwierdź</button>
+        </section>
+
+        <section id="prawa-glowna">
+
+            <section class="potrawa" onclick="dodaj(this)">
+                <img src="nalesniki.webp" alt="Naleśniki" value="Naleśniki">
+                <p>Naleśniki</p>
+            </section>
+
+            <section class="potrawa" onclick="dodaj(this)">
+                <img src="lasagne.webp" alt="Lasagne szpinakowa" value="Lasagne szpinakowa">
+                <p>Lasagne szpinakowa</p>
+            </section>
+
+            <section class="potrawa" onclick="dodaj(this)">
+                <img src="marchewka.webp" alt="Pieczona marchewka" value="Pieczona marchewka">
+                <p>Pieczona marchewka</p>
+            </section>
+
+            <section class="potrawa" onclick="dodaj(this)">
+                <img src="rosol.webp" alt="Wege rosół" value="Wege rosół">
+                <p>Wege rosół</p>
+            </section>
+
+            <section class="potrawa" onclick="dodaj(this)">
+                <img src="tarta.webp" alt="Tarta szparagowa" value="Tarta szparagowa">
+                <p>Tarta szparagowa</p>
+            </section>
+
+            <section class="potrawa" onclick="dodaj(this)">
+                <img src="kompot.webp" alt="Kompot" value="Kompot">
+                <p>Kompot</p>
+            </section>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>Wykonał: sebusiektech</p>
+    </footer>
+
+    <script>
+
+        function dodaj(sekcja) {
+            let potrawa = sekcja.querySelector(".potrawa img");
+            // alert(potrawa.getAttribute('value'));
+
+            let lewaGlowna = document.getElementById("lewa-glowna");
+            let lista = lewaGlowna.querySelector("ul");
+
+            punktor = document.createElement("li");
+
+            punktor.innerHTML = potrawa.getAttribute('value');
+            lista.appendChild(punktor);
+        }
+
+        function wyczysc() {
+            let lista = document.querySelector("ul");
+
+            while (lista.firstChild) {
+                lista.removeChild(lista.firstChild);
+            }
+        }
+
+        function wyslij() {
+            alert("Zamówienie zostało przekazane do realizacji");
+            let lista = document.querySelector("ul");
+
+            while (lista.firstChild) {
+                lista.removeChild(lista.firstChild);
+            }
+        }
+    </script>
+</body>
+
+</html>
