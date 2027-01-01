@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styl2.css">
+    <title>Stacja paliw</title>
+</head>
+
+<body>
+    <header id="baner">
+        <h1>Całodobowa stacja paliw</h1>
+    </header>
+
+    <nav id="menu">
+        <a href="stacja.html"><img src="home.png"></a>
+        <a href="obliczenia.html"><img src="znak.png"></a>
+        <a href="kwerendy.txt" download="kwerendy.txt">Pobierz dokumenty</a>
+    </nav>
+
+    <section id="lewa">
+        <h2>Orientacyjny koszt paliwa</h2>
+
+        <label for="rodzajPaliwa">Rodzaj paliwa (1-benzyna, 2-olej napędowy):</label>
+        <br>
+        <input type="number" name="rodzajPaliwa" id="rodzajPaliwa">
+        <br>
+        <label for="litry">Ile litrów?</label>
+        <br>
+        <input type="number" name="litry" id="litry">
+        <br>
+        <button type="button" onclick="oblicz();">OBLICZ</button>
+        <p id="wynik"></p>
+    </section>
+
+
+    <section id="prawa">
+        <img src="samochod.png" alt="samochód">
+    </section>
+
+    <footer>
+        <p>Stronę opracował: sebusiektech</p>
+    </footer>
+
+    <script>
+        function oblicz() {
+            let rodzaj = document.getElementById("rodzajPaliwa");
+            let litry = document.getElementById("litry");
+            let wynik = document.getElementById("wynik");
+
+            console.log(typeof (rodzaj.value));
+
+            let benzyna = 4;
+            let olejNapedowy = 3.5;
+
+            let wartosc = 0
+
+            if (rodzaj.value == "1") {
+                wartosc = Number(litry.value * benzyna);
+                wynik.innerHTML = "koszt paliwa: " + wartosc + " zł";
+            } else if (rodzaj.value == "2") {
+                wartosc = Number(litry.value * olejNapedowy);
+                wynik.innerHTML = "koszt paliwa: " + wartosc + " zł";
+            } else {
+                wynik.innerHTML = "koszt paliwa: " + wartosc + " zł";
+            }
+            // console.log(typeof(benzyna));
+        }
+    </script>
+</body>
+
+</html>
